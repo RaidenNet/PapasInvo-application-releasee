@@ -1,0 +1,67 @@
+{
+  "frontDesk": [
+    {
+      "title": "Modern POS Interface",
+      "description": "Fast, intuitive checkout system for front-desk operators."
+    },
+    {
+      "title": "Dynamic Item Preview",
+      "description": "Real-time visualization of selected item details, pricing, and high-resolution images."
+    },
+    {
+      "title": "E-Commerce Cart Synchronization",
+      "description": "Live two-way cart modifications synced directly with the online web store."
+    },
+    {
+      "title": "Customer & Loyalty Lookup",
+      "description": "Fast profile integration to apply member discounts or reward points at checkout."
+    }
+  ],
+  "storageRacks": [
+    {
+      "title": "Centralized Inventory Directory",
+      "description": "Complete view of shop inventory, rack locations, and real-time stock levels."
+    },
+    {
+      "title": "Stock Transfer & Replenishment:",
+      "description": "Dedicated workflows for creating, reviewing, and approving internal stock orders."
+    },
+    {
+      "title": "Receiving & Verification",
+      "description": "Streamlined receiving process to verify incoming supplier orders against purchase requests."
+    }
+
+  ],
+  "accounting": [
+    {
+      "title": "Inventory Aging Analysis",
+      "description": "Visual reports highlighting fast-moving vs. slow-moving stock to identify holding risks."
+    },
+    {
+      "title": "Urgent Reorder Tracker",
+      "description": "Real-time alert chart flagging critical stock levels and items requiring immediate reorder."
+    },
+    {
+      "title": "Inventory Matrix (Quadrant Chart)",
+      "description": "Strategic breakdown categorizing inventory by profitability and turnover rate (e.g., Stars, Slow Movers, High-Volume Cash Cows).  "
+    }
+  ],
+  "workbench": [
+    {
+      "title": "Next-Gen POS Interface",
+      "description": "Fast, intuitive checkout workflows designed to minimize counter wait times."
+    },
+    {
+      "title": "Image-Guided Item Lookup",
+      "description": "Visual cart previews showing product images and detailed specs during transaction entry."
+    },
+    {
+      "title": "E-Commerce Style Cart Controls",
+      "description": "Flexible cart modification capabilities bringing modern web-store cart handling to your store counter."
+    },
+    {
+      "title": "Integrated Scheduling & Team Chat",
+      "description": "Unified employee shift planner and private business group messaging built straight into the platform."
+    }
+  ]
+}

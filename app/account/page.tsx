@@ -55,7 +55,7 @@ export default function AccountPage() {
 
     return (
         <main className="flex-1 w-full max-w-md mx-auto px-6 py-12 flex flex-col gap-6">
-            <h2 className="text-xl font-extrabold uppercase tracking-widest text-yellow-400">
+            <h2 className="text-4xl font-passion-bold tracking-wider text-white text-center">
                 Forgot Password
             </h2>
 
