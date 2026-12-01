@@ -1,0 +1,881 @@
+{
+  "Dry Foods": [
+    {
+      "itemName": "Basmati",
+      "itemPrice": 1000,
+      "itemCost": 900,
+      "ImageUrl": "https://example.com/images/basmati-rice.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Keeri Samba",
+      "itemPrice": 800,
+      "itemCost": 700,
+      "ImageUrl": "https://example.com/images/keeri-samba.jpg",
+      "itemStock": 400
+    },
+    {
+      "itemName": "Macaroni",
+      "itemPrice": 400,
+      "itemCost": 300,
+      "ImageUrl": "https://example.com/images/macaroni.jpg",
+      "itemStock": 300
+    },
+    {
+      "itemName": "Green Gram (Mung Beans)",
+      "itemPrice": 200,
+      "itemCost": 150,
+      "ImageUrl": "https://example.com/images/green-gram.jpg",
+      "itemStock": 50
+    },
+    {
+      "itemName": "Red Dhal (Mysore Parippu)",
+      "itemPrice": 380,
+      "itemCost": 320,
+      "ImageUrl": "https://example.com/images/red-dhal.jpg",
+      "itemStock": 350
+    },
+    {
+      "itemName": "Rathu Kakulu (Red Raw Rice)",
+      "itemPrice": 220,
+      "itemCost": 185,
+      "ImageUrl": "https://example.com/images/rathu-kakulu.jpg",
+      "itemStock": 500
+    },
+    {
+      "itemName": "Nadu Rice",
+      "itemPrice": 230,
+      "itemCost": 195,
+      "ImageUrl": "https://example.com/images/nadu-rice.jpg",
+      "itemStock": 450
+    },
+    {
+      "itemName": "Chickpeas (Kadala)",
+      "itemPrice": 560,
+      "itemCost": 480,
+      "ImageUrl": "https://example.com/images/chickpeas.jpg",
+      "itemStock": 180
+    },
+    {
+      "itemName": "Soya Meat (90g Pack)",
+      "itemPrice": 140,
+      "itemCost": 110,
+      "ImageUrl": "https://example.com/images/soya-meat.jpg",
+      "itemStock": 250
+    },
+    {
+      "itemName": "Dried Sprats (Haalmasso)",
+      "itemPrice": 1200,
+      "itemCost": 1000,
+      "ImageUrl": "https://example.com/images/dried-sprats.jpg",
+      "itemStock": 120
+    }
+  ],
+  "Spices & Condiments": [
+    {
+      "itemName": "Chilli Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 320,
+      "itemCost": 250,
+      "ImageUrl": "https://example.com/images/curry-powder.jpg",
+      "itemStock": 150
+    },
+    {
+      "itemName": "Chillie Pieces",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Turmeric Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Pepper Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Cummin Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Curry Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Jaffna Curry Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Meat Curry Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Red Fish Curry Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Milky Fish Curry Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Roasted Chilli Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Roasted Curry Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Mustard Powder",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Chicken Masala",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Fish Masala",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Biriyani Masala",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Cinnamon Box",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Garam Masala",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    },
+    {
+      "itemName": "Garlic Box",
+      "itemBrand": "Wijaya",
+      "itemPrice": 450,
+      "itemCost": 360,
+      "ImageUrl": "https://example.com/images/chilli-powder.jpg",
+      "itemStock": 200
+    }
+  ],
+  "Tea & Beverages": [
+    {
+      "itemName": "Ceylon Black Tea (BOPF)",
+      "itemPrice": 650,
+      "itemCost": 520,
+      "ImageUrl": "https://example.com/images/ceylon-tea.jpg",
+      "itemStock": 220
+    },
+    {
+      "itemName": "Full Cream Milk Powder",
+      "itemPrice": 1050,
+      "itemCost": 920,
+      "ImageUrl": "https://example.com/images/milk-powder.jpg",
+      "itemStock": 300
+    },
+    {
+      "itemName": "Samahan Herbal Drink (10 Pack)",
+      "itemPrice": 350,
+      "itemCost": 280,
+      "ImageUrl": "https://example.com/images/samahan.jpg",
+      "itemStock": 180
+    }
+  ],
+  "Cooking Essentials": [
+    {
+      "itemName": "White Coconut Oil",
+      "itemPrice": 850,
+      "itemCost": 720,
+      "ImageUrl": "https://example.com/images/coconut-oil.jpg",
+      "itemStock": 160
+    },
+    {
+      "itemName": "Coconut Milk Powder",
+      "itemPrice": 480,
+      "itemCost": 390,
+      "ImageUrl": "https://example.com/images/coconut-milk-powder.jpg",
+      "itemStock": 210
+    },
+    {
+      "itemName": "Iodized Table Salt",
+      "itemPrice": 120,
+      "itemCost": 90,
+      "ImageUrl": "https://example.com/images/table-salt.jpg",
+      "itemStock": 400
+    },
+    {
+      "itemName": "Brown Sugar",
+      "itemPrice": 260,
+      "itemCost": 215,
+      "ImageUrl": "https://example.com/images/brown-sugar.jpg",
+      "itemStock": 350
+    }
+  ],
+  "Fruits & Vegetables": [
+    {
+      "itemName": "Ambul Banana (Kesel)",
+      "itemPrice": 240,
+      "itemCost": 180,
+      "ImageUrl": "https://example.com/images/ambul-banana.jpg",
+      "itemStock": 120
+    },
+    {
+      "itemName": "Red Papaya (Gaslabu)",
+      "itemPrice": 220,
+      "itemCost": 165,
+      "ImageUrl": "https://example.com/images/papaya.jpg",
+      "itemStock": 85
+    },
+    {
+      "itemName": "Pineapple (Annasi)",
+      "itemPrice": 450,
+      "itemCost": 350,
+      "ImageUrl": "https://example.com/images/pineapple.jpg",
+      "itemStock": 60
+    },
+    {
+      "itemName": "Up-Country Carrots",
+      "itemPrice": 360,
+      "itemCost": 280,
+      "ImageUrl": "https://example.com/images/carrots.jpg",
+      "itemStock": 150
+    },
+    {
+      "itemName": "Big Onions (B-Onions)",
+      "itemPrice": 280,
+      "itemCost": 220,
+      "ImageUrl": "https://example.com/images/big-onions.jpg",
+      "itemStock": 300
+    },
+    {
+      "itemName": "Potatoes (Nuwara Eliya)",
+      "itemPrice": 340,
+      "itemCost": 270,
+      "ImageUrl": "https://example.com/images/potatoes.jpg",
+      "itemStock": 250
+    },
+    {
+      "itemName": "Green Chillies (Amu Miris)",
+      "itemPrice": 480,
+      "itemCost": 380,
+      "ImageUrl": "https://example.com/images/green-chillies.jpg",
+      "itemStock": 70
+    },
+    {
+      "itemName": "Fresh Coconut (Pol)",
+      "itemPrice": 130,
+      "itemCost": 100,
+      "ImageUrl": "https://example.com/images/coconut.jpg",
+      "itemStock": 400
+    }
+  ],
+  "Frozen Foods": [
+    {
+      "itemName": "Wonder Cones Vanilla",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Wonder Cones Chocolate",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Wonder Bar Vanilla",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Wonder Bar Chocolate",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Mixed fruit and Vanilla Flavor 2 Bar",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Vanilla Faluda flavor 2 Bar",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Wonder vanilla Shock",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Wonder Choc Shock",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Vanilla",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Chocolate",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Strawberry",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Fruit and Nut",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Hakuru Mix",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Karutha Kolumban",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Vanilla & Chocolate Twist",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    },
+    {
+      "itemName": "Vanilla & Chocolate Double Delight",
+      "itemBrand": "Elephant House",
+      "itemPrice": 680,
+      "itemCost": 550,
+      "ImageUrl": "https://example.com/images/vanilla-ice-cream.jpg",
+      "itemStock": 80
+    }
+  ],
+  "Meat & Fish": [
+    {
+      "itemName": "Skinless Chicken Breast",
+      "itemPrice": 1450,
+      "itemCost": 1250,
+      "ImageUrl": "https://example.com/images/chicken-breast.jpg",
+      "itemStock": 90
+    },
+    {
+      "itemName": "Whole Curry Chicken",
+      "itemPrice": 1150,
+      "itemCost": 980,
+      "ImageUrl": "https://example.com/images/whole-chicken.jpg",
+      "itemStock": 110
+    },
+    {
+      "itemName": "Thalapath (Sailfish) Slices",
+      "itemPrice": 2200,
+      "itemCost": 1900,
+      "ImageUrl": "https://example.com/images/thalapath-fish.jpg",
+      "itemStock": 50
+    },
+    {
+      "itemName": "Kelawalla (Yellowfin Tuna)",
+      "itemPrice": 1850,
+      "itemCost": 1580,
+      "ImageUrl": "https://example.com/images/kelawalla-tuna.jpg",
+      "itemStock": 65
+    },
+    {
+      "itemName": "Fresh Prawns (Isso)",
+      "itemPrice": 2100,
+      "itemCost": 1800,
+      "ImageUrl": "https://example.com/images/prawns.jpg",
+      "itemStock": 45
+    },
+    {
+      "itemName": "Linna (Mackerel Scad)",
+      "itemPrice": 950,
+      "itemCost": 780,
+      "ImageUrl": "https://example.com/images/linna-fish.jpg",
+      "itemStock": 80
+    }
+  ],
+  "Biscuit": [
+  {
+    "itemName": "Maliban Cream Cracker (125g, 190g, 330g, 500g)",
+    "itemBrand": "Maliban",
+    "itemPrice": 0,
+    "itemCost": 0,
+    "ImageUrl": "",
+    "itemStock": 0
+  },
+  {
+    "itemName": "Bran Cracker (140g, 220g)",
+    "itemBrand": "Maliban",
+    "itemPrice": 0,
+    "itemCost": 0,
+    "ImageUrl": "",
+    "itemStock": 0
+  },
+  {
+    "itemName": "Spicy Cracker (85g, 170g)",
+    "itemBrand": "Maliban",
+    "itemPrice": 0,
+    "itemCost": 0,
+    "ImageUrl": "",
+    "itemStock": 0
+  },
+  {
+    "itemName": "Cracker Thins (95g, 190g)",
+    "itemBrand": "Maliban",
+    "itemPrice": 0,
+    "itemCost": 0,
+    "ImageUrl": "",
+    "itemStock": 0
+  },
+  {
+    "itemName": "Veggie Cracker (85g, 170g)",
+    "itemBrand": "Maliban",
+    "itemPrice": 0,
+    "itemCost": 0,
+    "ImageUrl": "",
+    "itemStock": 0
+  },{
+      "itemName": "Orange Cream (100g, 400g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Custard Cream (100g, 400g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Real Double Chocolate & Vanilla (110g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Real Double Strawberry & Vanilla (110g)",
+      "itemBrand": "Maliban",
+      "itemCost": 0,
+      "itemPrice": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Chocolate Cream (100g, 400g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },{
+      "itemName": "Milk Short Cake (80g, 200g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Inguru (80g, 240g, 370g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Nice (100g, 435g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Sorties (65g, 325g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Gold Marie (75g, 300g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Light Marie (50g, 220g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Chocolate Marie (75g, 300g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Chocolate Wafers (100g, 250g, 400g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Vanilla Wafers (100g, 250g, 400g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Lemon Wafers",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Gem (30g, 100g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Hawaiian Cookies (100g, 200g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Yo Yo Lemon (50g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Yo Yo Choco (50g, 230g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Yo Yo Vanilla (50g, 230g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Zellers Imorre",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Zellers Roundies",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Krisco (170g, 215g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Cheesebits (25g, 80g, 170g, 245g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Chick Bits (30g, 80g, 170g, 280g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Snackers Cheese & Chillie (30g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Snackers Masala (30g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Snackers Spicy (30g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Snackers Korean Ramen (25g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Maliban Tempo (45g, 110g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Lemon Puff (100g, 200g, 400g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Chocolate Puff (100g, 200g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "White Chocolate Puff (200g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Cheese Puff (100g, 200g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Gift Selection (400g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Tea Time Assortment (200g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Classique Biscuit Assortment (500g)",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Real Temptation White",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Real Temptation Dark",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Real Temptation Coffee",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Real Temptation Hazelnut",
+      "itemBrand": "Maliban",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    }
+]
+}

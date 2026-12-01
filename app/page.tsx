@@ -23,25 +23,20 @@ export default function Home() {
               title="Front Desk"
               description="Handle your friendly customer with our updated customer system no more line in front of your desk."
               image={frontDeskImg.src}
+              href="/template?type=grocery"
           />
           <TitleCard
               title="Storage Racks"
               description="Handel your stock using smart tools. Divide items to groups for easy to manage your inventory."
               image={storeRackImg.src}
+              href="/template?type=grocery"
           />
           <TitleCard
               title="Accountant & Tax"
               description="Most boring part of your business but with our tools and chart sit back let’s do it for you."
               image={accountingImg.src}
+              href="/template?type=grocery"
           />
-        </section>
-        <section className="flex items-center justify-center">
-          <div className="flex items-center gap-10">
-            <h2 className="anton-regular text-4xl tracking-wider text-white">
-              Papa&apos;s Invo WorkBench
-            </h2>
-            <Link href={"/workbench"} className="rounded-lg bg-white px-4 py-2 text-black shadow-xl"> Enter </Link>
-          </div>
         </section>
         <section className="flex flex-col gap-20">
           <div className="flex flex-col gap-10">

@@ -25,16 +25,19 @@ export default function WorkbenchPage():JSX.Element {
                     title="Mac"
                     description="Handle your friendly customer with our updated customer system no more line in front of your desk."
                     image={macImage.src}
+                    href="/template?type=grocery"
                 />
                 <TitleCard
                     title="Window / Linux"
                     description="Handel your stock using smart tools. Divide items to groups for easy to manage your inventory."
                     image={windowLinuxImage.src}
+                    href="/template?type=grocery"
                 />
                 <TitleCard
                     title="Android"
                     description="Handel your stock using smart tools. Divide items to groups for easy to manage your inventory."
                     image={androidImage.src}
+                    href="/template?type=grocery"
                 />
             </section>
         </main>
