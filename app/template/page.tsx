@@ -1,6 +1,6 @@
 "use client";
 
-import React, { JSX, useState, useEffect, useMemo } from "react";
+import React, { Suspense, JSX, useState, useEffect, useMemo } from "react";
 import { useSearchParams } from "next/navigation";
 import groceryData from "@/app/assets/grocery_items.json";
 import hardwareData from "@/app/assets/hardware_store_items.json";
@@ -44,7 +44,8 @@ function formatItemsForPayload(items: GroceryItem[]): UploadItemPayload[] {
     }));
 }
 
-export default function TemplateContent(): JSX.Element {
+
+function TemplateContent(): JSX.Element {
     const searchParams = useSearchParams();
     const type = searchParams.get("type") || "grocery";
     const savedStorageKey = `papasinvo_saved:${type}`;
@@ -325,5 +326,13 @@ export default function TemplateContent(): JSX.Element {
                 </div>
             )}
         </main>
+    );
+}
+
+export default function TemplatePage(): JSX.Element {
+    return (
+        <Suspense fallback={<div className="p-8 text-neutral-400">Loading template...</div>}>
+            <TemplateContent />
+        </Suspense>
     );
 }
