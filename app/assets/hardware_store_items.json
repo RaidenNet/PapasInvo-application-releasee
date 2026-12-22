@@ -3,353 +3,345 @@
     {
       "itemName": "INSEE Sanstha Cement (50kg Bag)",
       "itemBrand": "INSEE",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.siamcitycement.com//upload/prod/pictures/pic-202310041681070872_43780_25-642.png",
+      "itemStock": 0
     },
     {
       "itemName": "INSEE Mahaweli Marine Plus Cement (50kg Bag)",
       "itemBrand": "INSEE",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.siamcitycement.com//upload/prod/pictures/pic-202310041681070883_27304_25-643.png",
+      "itemStock": 0
     },
     {
       "itemName": "INSEE Rapidflow Plus Cement (50kg Bag)",
       "itemBrand": "INSEE",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.siamcitycement.com//upload/prod/pictures/pic-202310041681070898_42769_25-644.png",
+      "itemStock": 0
     },
     {
       "itemName": "INSEE Hi-Crete Cement (50kg Bag)",
       "itemBrand": "INSEE",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.siamcitycement.com//upload/prod/pictures/pic-202310041681070912_80871_25-645.png",
+      "itemStock": 0
     },
     {
       "itemName": "INSEE Extra Cement (50kg Bag)",
       "itemBrand": "INSEE",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.siamcitycement.com//upload/prod/pictures/pic-202310041681070924_25265_25-646.png",
+      "itemStock": 0
     },
     {
       "itemName": "TOKYO SUPER Blended Hydraulic Cement (50kg Bag)",
       "itemBrand": "TOKYO SUPER",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://tokyocement.com/wp-content/uploads/2020/05/tokyo-blended.png",
+      "itemStock": 0
     },
     {
       "itemName": "TOKYO SUPER Ordinary Portland Cement (50kg Bag)",
       "itemBrand": "TOKYO SUPER",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://tokyocement.com/wp-content/uploads/2021/11/tokyo-ordinary-new.png",
+      "itemStock": 0
     },
     {
       "itemName": "NIPPON Blended Hydraulic Cement (50kg Bag)",
       "itemBrand": "TOKYO SUPER",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://tokyocement.com/wp-content/uploads/2021/11/nippon-blended-new.png",
+      "itemStock": 0
     },
     {
       "itemName": "NIPPON Ordinary Portland Cement (50kg Bag)",
       "itemBrand": "TOKYO SUPER",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://tokyocement.com/wp-content/uploads/2020/05/nippon-ordinary.png",
+      "itemStock": 0
     },
     {
       "itemName": "ATLAS Masonry Cement (50kg Bag)",
       "itemBrand": "TOKYO SUPER",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
-    },
-    {
-      "itemName": "ATLAS Masonry Cement (50kg Bag)",
-      "itemBrand": "TOKYO SUPER",
-      "itemPrice": 2450,
-      "itemCost": 2250,
-      "ImageUrl": "https://example.com/images/portland-cement.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://tokyocement.com/wp-content/themes/blankslate/assets/images/atlas-hero-img.png",
+      "itemStock": 0
     },
     {
       "itemName": "River Sand (Cube)",
-      "itemBrand": "NONE",
-      "itemPrice": 18500,
-      "itemCost": 16000,
-      "ImageUrl": "https://example.com/images/river-sand.jpg",
-      "itemStock": 20
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "3/4 Inch Metal (Crushed Stone)",
-      "itemBrand": "NONE",
-      "itemPrice": 16500,
-      "itemCost": 14200,
-      "ImageUrl": "https://example.com/images/crushed-stone.jpg",
-      "itemStock": 25
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Cement Concrete Blocks (4 Inch)",
-      "itemBrand": "NONE",
-      "itemPrice": 110,
-      "itemCost": 90,
-      "ImageUrl": "https://example.com/images/concrete-block.jpg",
-      "itemStock": 800
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa QST Re-bars 8mm (12m)",
       "itemBrand": "MELWA",
-      "itemPrice": 1850,
-      "itemCost": 1650,
-      "ImageUrl": "https://example.com/images/tor-steel-10mm.jpg",
-      "itemStock": 120
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/qst1-395x300-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa QST Re-bars 10mm (12m)",
       "itemBrand": "MELWA",
-      "itemPrice": 1850,
-      "itemCost": 1650,
-      "ImageUrl": "https://example.com/images/tor-steel-10mm.jpg",
-      "itemStock": 120
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/qst1-395x300-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa QST Re-bars 12mm (12m)",
       "itemBrand": "MELWA",
-      "itemPrice": 2650,
-      "itemCost": 2380,
-      "ImageUrl": "https://example.com/images/tor-steel-12mm.jpg",
-      "itemStock": 100
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/qst1-395x300-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa QST Re-bars 16mm (12m)",
       "itemBrand": "MELWA",
-      "itemPrice": 2650,
-      "itemCost": 2380,
-      "ImageUrl": "https://example.com/images/tor-steel-12mm.jpg",
-      "itemStock": 100
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/qst1-395x300-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa QST Re-bars 20mm (12m)",
       "itemBrand": "MELWA",
-      "itemPrice": 2650,
-      "itemCost": 2380,
-      "ImageUrl": "https://example.com/images/tor-steel-12mm.jpg",
-      "itemStock": 100
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/qst1-395x300-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa QST Re-bars 25mm (12m)",
       "itemBrand": "MELWA",
-      "itemPrice": 2650,
-      "itemCost": 2380,
-      "ImageUrl": "https://example.com/images/tor-steel-12mm.jpg",
-      "itemStock": 100
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/qst1-395x300-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa QST Re-bars 32mm (12m)",
       "itemBrand": "MELWA",
-      "itemPrice": 2650,
-      "itemCost": 2380,
-      "ImageUrl": "https://example.com/images/tor-steel-12mm.jpg",
-      "itemStock": 100
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/qst1-395x300-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa QST Re-bars 40mm (12m)",
       "itemBrand": "MELWA",
-      "itemPrice": 2650,
-      "itemCost": 2380,
-      "ImageUrl": "https://example.com/images/tor-steel-12mm.jpg",
-      "itemStock": 100
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/qst1-395x300-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa Wire Rods",
       "itemBrand": "MELWA",
-      "itemPrice": 550,
-      "itemCost": 460,
-      "ImageUrl": "https://example.com/images/binding-wire.jpg",
-      "itemStock": 90
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/coils1-395x300-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1/2 (21.00mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1/2 (21.00mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1/2 (21.00mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1/2 (21.00mm) x 1.80mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1/2 (21.00mm) x 2.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 3/4 (27.00mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 3/4 (27.00mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 3/4 (27.00mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 3/4 (27.00mm) x 1.80mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 3/4 (27.00mm) x 2.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 114
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 (33.70mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 (33.70mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 (33.70mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 (33.70mm) x 1.80mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 (33.70mm) x 2.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 (33.70mm) x 2.30mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 (33.70mm) x 3.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/4 (42.40mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/4 (42.40mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/4 (42.40mm) x 1.80mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/4 (42.40mm) x 2.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
       "itemStock": 61
     },
     {
@@ -357,7 +349,7 @@
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
       "itemStock": 61
     },
     {
@@ -365,7 +357,7 @@
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
       "itemStock": 61
     },
     {
@@ -373,143 +365,143 @@
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 61
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/2 (48.00mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/2 (48.00mm) x 1.80mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/2 (48.00mm) x 2.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/2 (48.00mm) x 2.30mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/2 (48.00mm) x 3.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/2 (48.00mm) x 3.20mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 1 1/2 (48.00mm) x 3.20mm x 6.0m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 2 (60.30mm) x 1.60mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 2 (60.30mm) x 1.80mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 2 (60.30mm) x 2.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 2 (60.30mm) x 2.30mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 2 (60.30mm) x 3.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 3 (88.90mm) x 2.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 3 (88.90mm) x 3.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 37
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 4 (114.30mm) x 2.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 14
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Pipe - 4 (114.30mm) x 3.00mm x 5.8m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-pipe.jpg",
-      "itemStock": 14
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 1 1/2 x 3/4 (38 x 19mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
       "itemStock": 0
     },
     {
@@ -517,7 +509,7 @@
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
       "itemStock": 0
     },
     {
@@ -525,7 +517,7 @@
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
       "itemStock": 0
     },
     {
@@ -533,7 +525,7 @@
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
       "itemStock": 0
     },
     {
@@ -541,7 +533,7 @@
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
       "itemStock": 0
     },
     {
@@ -549,7 +541,7 @@
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
       "itemStock": 0
     },
     {
@@ -557,440 +549,1280 @@
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 50
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 2\" x 1\" (50 x 25mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 50
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 2\" x 1\" (50 x 25mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 50
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 2\" x 1\" (50 x 25mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 50
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 2\" x 1\" (50 x 25mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 50
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 2\" x 1\" (50 x 25mm) x 3.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 50
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 3\" x 1\" (75 x 25mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 50
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 3\" x 1\" (75 x 25mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 50
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 3\" x 1\" (75 x 25mm) x 1.50mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 50
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 3\" x 1 1/2\" (75 x 38mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 3\" x 1 1/2\" (75 x 38mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 3\" x 1 1/2\" (75 x 38mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 3\" x 1 1/2\" (75 x 38mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 3\" x 1 1/2\" (75 x 38mm) x 3.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 4\" x 2\" (100 x 50mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 4\" x 2\" (100 x 50mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 4\" x 2\" (100 x 50mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 4\" x 2\" (100 x 50mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 4\" x 2\" (100 x 50mm) x 3.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 5\" x 2 1/2\" (120 x 63mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 5\" x 2 1/2\" (120 x 63mm) x 3.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 35
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box (Rectangle) - 6\" x 3\" (152 x 75mm) x 3.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-rectangle.jpg",
-      "itemStock": 25
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1/2\" x 1/2\" (12.7 x 12.7mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 3/4\" x 3/4\" (19 x 19mm) x 0.90mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 3/4\" x 3/4\" (19 x 19mm) x 1.10mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 3/4\" x 3/4\" (19 x 19mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 3/4\" x 3/4\" (19 x 19mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 3/4\" x 3/4\" (19 x 19mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 3/4\" x 3/4\" (19 x 19mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1\" x 1\" (25 x 25mm) x 0.90mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1\" x 1\" (25 x 25mm) x 1.10mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1\" x 1\" (25 x 25mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1\" x 1\" (25 x 25mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1\" x 1\" (25 x 25mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1\" x 1\" (25 x 25mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 100
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1 1/2\" x 1 1/2\" (38 x 38mm) x 1.10mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 42
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1 1/2\" x 1 1/2\" (38 x 38mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 42
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1 1/2\" x 1 1/2\" (38 x 38mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 42
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1 1/2\" x 1 1/2\" (38 x 38mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 42
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1 1/2\" x 1 1/2\" (38 x 38mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 42
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 1 1/2\" x 1 1/2\" (38 x 38mm) x 3.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 42
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 2\" x 2\" (50 x 50mm) x 1.20mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 25
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 2\" x 2\" (50 x 50mm) x 1.40mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 25
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 2\" x 2\" (50 x 50mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 25
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 2\" x 2\" (50 x 50mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 25
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 2\" x 2\" (50 x 50mm) x 3.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 25
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 3\" x 3\" (75 x 75mm) x 1.60mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 20
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 3\" x 3\" (75 x 75mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 20
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 3\" x 3\" (75 x 75mm) x 3.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 20
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 4\" x 4\" (100 x 100mm) x 2.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 15
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa GI Box Bar (Square) - 4\" x 4\" (100 x 100mm) x 3.00mm x 5.5m",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 15
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2021/12/cat_2-395x267-1.jpg",
+      "itemStock": 0
     },
     {
       "itemName": "Melwa Welding Electrodes",
       "itemBrand": "MELWA",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": "https://example.com/images/gi-box-square.jpg",
-      "itemStock": 15
+      "ImageUrl": "https://melwa.com/wp-content/uploads/2023/10/wirerods.jpg",
+      "itemStock": 0
+    },
+    {
+      "itemName": "QT Bars 8mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "QT Bars 10mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "QT Bars 12mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "QT Bars 16mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "QT Bars 20mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "QT Bars 25mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "QT Bars 32mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "QT Bars 40mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 15mm 1/2 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 15mm 1/2 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 20mm 3/4 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 25mm 1 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 25mm 1 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 32mm 1 1/4 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 40mm 1 1/2 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 50mm 2 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 65mm 2 1/2 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Pipes 80mm 3 inches",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 20x20mm (3/4 x 3/4 in) 1.1mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 20x20mm (3/4 x 3/4 in) 1.2mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 20x20mm (3/4 x 3/4 in) 1.4mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 20x20mm (3/4 x 3/4 in) 1.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 25x25mm (1 x 1 in) 1.1mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 25x25mm (1 x 1 in) 1.2mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 25x25mm (1 x 1 in) 1.4mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 25x25mm (1 x 1 in) 1.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 25x25mm (1 x 1 in) 2.0mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 30x30mm (1-1/4 x 1-1/4 in) 1.2mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 40x40mm (1-1/2 x 1-1/2 in) 1.1mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 40x40mm (1-1/2 x 1-1/2 in) 1.2mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 40x40mm (1-1/2 x 1-1/2 in) 1.4mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 40x40mm (1-1/2 x 1-1/2 in) 1.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 40x40mm (1-1/2 x 1-1/2 in) 2.0mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 40x40mm (1-1/2 x 1-1/2 in) 2.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x25mm (2 x 1 in) 1.2mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x25mm (2 x 1 in) 1.4mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x25mm (2 x 1 in) 1.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x25mm (2 x 1 in) 2.0mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x50mm (2 x 2 in) 1.2mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x50mm (2 x 2 in) 1.4mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x50mm (2 x 2 in) 1.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x50mm (2 x 2 in) 2.0mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x40mm (3 x 1-1/2 in) 1.2mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x40mm (3 x 1-1/2 in) 1.4mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x40mm (3 x 1-1/2 in) 1.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x40mm (3 x 1-1/2 in) 2.0mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x40mm (3 x 1-1/2 in) 2.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x40mm (3 x 1-1/2 in) 2.9mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x100mm (2 x 4 in) 1.2mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x100mm (2 x 4 in) 1.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x100mm (2 x 4 in) 2.0mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x100mm (2 x 4 in) 2.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x100mm (2 x 4 in) 2.9mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 70x70mm (3 x 3 in) 1.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 70x70mm (3 x 3 in) 2.0mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x80mm (3 x 3 in) 1.6mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x80mm (3 x 3 in) 2.0mm",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 30x60mm 1.2mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 30x60mm 1.4mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 30x60mm 1.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 30x60mm 2.0mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 30x60mm 2.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 30x60mm 2.9mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 40x40mm 1.1mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 40x40mm 2.9mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 45x45mm 1.2mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 45x45mm 1.4mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 45x45mm 1.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 45x45mm 2.0mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 45x45mm 2.3mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 45x45mm 2.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x50mm 2.3mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x50mm 2.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x50mm 2.9mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 60x60mm 1.2mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 60x60mm 1.4mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 60x60mm 1.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 60x60mm 2.0mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 60x60mm 2.3mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 60x60mm 2.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 60x60mm 2.9mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 70x70mm 2.3mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 70x70mm 2.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 70x70mm 2.9mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x80mm 2.3mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x80mm 2.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 80x80mm 2.9mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 75x75mm 1.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 75x75mm 2.0mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 75x75mm 2.3mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 75x75mm 2.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 75x75mm 2.9mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x75mm 1.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x75mm 2.0mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x75mm 2.3mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x75mm 2.6mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Box Bars 50x75mm 2.9mm (On Request)",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "",
+      "itemStock": 0
+    },
+    {
+      "itemName": "BRC MESH 2*2",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "BRC MESH 4*4",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "BRC MESH 6*6",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "BRC MESH 8*8",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/brc-mesh-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "GI Mesh 2*2",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/gi-mesh-cover.png",
+      "itemStock": 0
     },
     {
       "itemName": "Tile Adhesive (25kg Bag)",
-      "itemBrand": "NONE",
-      "itemPrice": 1950,
-      "itemCost": 1680,
-      "ImageUrl": "https://example.com/images/tile-adhesive.jpg",
-      "itemStock": 75
+      "itemBrand": "Nippon",
+      "itemPrice": 1944,
+      "itemCost": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/50b76cbb08d2d2ccdd98a6eb83545df642dda605.jpg",
+      "itemStock": 0
     },
     {
-      "itemName": "White Tile Grout (1kg)",
-      "itemBrand": "NONE",
-      "itemPrice": 380,
-      "itemCost": 290,
-      "ImageUrl": "https://example.com/images/tile-grout.jpg",
-      "itemStock": 140
+      "itemName": "Tile Grout Polymer modified (1kg)",
+      "itemBrand": "Swisstek",
+      "itemPrice": 320,
+      "itemCost": 0,
+      "ImageUrl": "https://swisstekceylon.com/wp-content/uploads/2022/01/GroutPacks_PolymerModified-e1642945475223-1017x1536.png",
+      "itemStock": 0
     },
     {
-      "itemName": "Corrugated Asbestos Roofing Sheet (8ft)",
-      "itemBrand": "NONE",
-      "itemPrice": 3800,
-      "itemCost": 3400,
-      "ImageUrl": "https://example.com/images/roofing-sheet.jpg",
-      "itemStock": 60
+      "itemName": "Tile Grout Super Polymer (1kg)",
+      "itemBrand": "Swisstek",
+      "itemPrice": 625,
+      "itemCost": 0,
+      "ImageUrl": "https://swisstekceylon.com/wp-content/uploads/2022/01/GroutPacks_SuperPolymer-e1642945371409-993x1536.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Cement Roofing Sheet",
+      "itemBrand": "Rhino",
+      "itemPrice": 4320,
+      "itemCost": 0,
+      "ImageUrl": "https://rhino.lk/wp-content/uploads/2022/03/rhino-sheets-800x2000.jpg",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Autumn Red Cement Roofing Sheet",
+      "itemBrand": "Rhino",
+      "itemPrice": 5580,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Premier Cement Roofing Sheet",
+      "itemBrand": "Rhino",
+      "itemPrice": 4300,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     }
   ],
   "Plumbing & PVC": [
@@ -1000,7 +1832,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": "https://example.com/images/roofing-sheet.jpg",
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1008,7 +1840,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1016,7 +1848,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1024,7 +1856,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1032,7 +1864,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1040,7 +1872,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1048,7 +1880,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1056,7 +1888,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1064,7 +1896,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1072,7 +1904,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1080,7 +1912,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1088,7 +1920,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1096,7 +1928,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1104,7 +1936,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1112,7 +1944,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1120,7 +1952,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1128,7 +1960,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1136,7 +1968,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1144,7 +1976,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1152,7 +1984,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1160,7 +1992,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1168,7 +2000,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1176,7 +2008,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1184,7 +2016,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1192,7 +2024,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1200,7 +2032,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1208,7 +2040,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1216,7 +2048,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1224,7 +2056,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1232,7 +2064,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1240,7 +2072,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1248,7 +2080,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1256,7 +2088,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1264,7 +2096,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1272,7 +2104,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1280,7 +2112,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1288,7 +2120,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1296,7 +2128,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1304,7 +2136,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1312,7 +2144,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1320,7 +2152,7 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
       },
       {
@@ -1328,530 +2160,586 @@
         "itemBrand": "S-lon",
         "itemPrice": 0,
         "itemCost": 0,
-        "ImageUrl": 0,
+        "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
         "itemStock": 0
-      }
+      },
+    {
+      "itemName": "Hybrid Triple Layer",
+      "itemBrand": "Arpico",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.rpcpolymers.com/public/images/main-banner1.jpg",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Hybrid 2 Layer",
+      "itemBrand": "Arpico",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.rpcpolymers.com/public/images/hybrid-tank-double-layer1.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "Hybrid Fusion Tanks",
+      "itemBrand": "Arpico",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.rpcpolymers.com/public/images/main-banner8.jpg",
+      "itemStock": 0
+    },
+    {
+      "itemName": "The Plastishells Tank",
+      "itemBrand": "Arpico",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.rpcpolymers.com/public/images/the-plastishells-tank.jpg",
+      "itemStock": 0
+    },
+    {
+      "itemName": "The Plastishells Tank 3 layer water tank",
+      "itemBrand": "Arpico",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.rpcpolymers.com/public/images/super-star.jpg",
+      "itemStock": 0
+    },
+    {
+      "itemName": "AQUA TOUGH",
+      "itemBrand": "Arpico",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.rpcpolymers.com/public/images/aqua-tough.jpg",
+      "itemStock": 0
+    },
+    {
+      "itemName": "SUMP TANK",
+      "itemBrand": "Arpico",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.rpcpolymers.com/public/images/sump-tank.jpg",
+      "itemStock": 0
+    }
 
   ],
   "Electrical & Lighting": [
     {
       "itemName": "11Watt 3000K E27 LED Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "11Watt 4000K E27 LED Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "11Watt 6500K B22 Emergency Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "11Watt 6500K E27 Emergency Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "11Watt 6500K E27 LED Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "11Watt WiFi Smart LED (CCT Only)",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "11Watt WiFi Smart LED (CCT+RGB)",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "12.5Watt B22 3000K ECO LED Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "12.5Watt B22 6500K ECO LED Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "12.5Watt E27 3000K ECO LED Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 8900,
-      "itemCost": 7800,
-      "ImageUrl": "https://example.com/images/copper-wire-1-5mm.jpg",
-      "itemStock": 45
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "12.5Watt E27 6500K ECO LED Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 14200,
-      "itemCost": 12500,
-      "ImageUrl": "https://example.com/images/copper-wire-2-5mm.jpg",
-      "itemStock": 35
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "12Watt 3000K E27 LED Stick Lamp",
       "itemBrand": "ORANGE",
-      "itemPrice": 650,
-      "itemCost": 510,
-      "ImageUrl": "https://example.com/images/13a-socket.jpg",
-      "itemStock": 180
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 1Gang 1Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 540,
-      "itemCost": 420,
-      "ImageUrl": "https://example.com/images/177-1001.jpg",
-      "itemStock": 200
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 1Gang 2Way Bell Press Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 620,
-      "itemCost": 480,
-      "ImageUrl": "https://example.com/images/177-1008.jpg",
-      "itemStock": 120
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 1Gang 2Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 610,
-      "itemCost": 475,
-      "ImageUrl": "https://example.com/images/177-1011.jpg",
-      "itemStock": 150
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 2Gang 1Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 690,
-      "itemCost": 540,
-      "ImageUrl": "https://example.com/images/177-1002.jpg",
-      "itemStock": 160
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 2Gang 2Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 850,
-      "itemCost": 660,
-      "ImageUrl": "https://example.com/images/177-1012.jpg",
-      "itemStock": 110
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 3Gang 1Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 825,
-      "itemCost": 640,
-      "ImageUrl": "https://example.com/images/177-1003.jpg",
-      "itemStock": 130
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 3Gang 2Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 1150,
-      "itemCost": 890,
-      "ImageUrl": "https://example.com/images/177-1013.jpg",
-      "itemStock": 90
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 4Gang 1Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 980,
-      "itemCost": 760,
-      "ImageUrl": "https://example.com/images/177-1004.jpg",
-      "itemStock": 100
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 4Gang 2Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 1550,
-      "itemCost": 1200,
-      "ImageUrl": "https://example.com/images/177-1014.jpg",
-      "itemStock": 75
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 5Gang 1Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 1340,
-      "itemCost": 1040,
-      "ImageUrl": "https://example.com/images/177-1005.jpg",
-      "itemStock": 80
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 10Amp. 5Gang 2Way Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 1890,
-      "itemCost": 1460,
-      "ImageUrl": "https://example.com/images/177-1015.jpg",
-      "itemStock": 60
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 13Amp. Switched Socket Outlet",
       "itemBrand": "ORANGE",
-      "itemPrice": 890,
-      "itemCost": 690,
-      "ImageUrl": "https://example.com/images/177-1072.jpg",
-      "itemStock": 180
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 13Amp. Switched Socket Outlet with Neon",
       "itemBrand": "ORANGE",
-      "itemPrice": 980,
-      "itemCost": 760,
-      "ImageUrl": "https://example.com/images/177-1136.jpg",
-      "itemStock": 140
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 13Amp. Twin Switched Socket Outlet",
       "itemBrand": "ORANGE",
-      "itemPrice": 1650,
-      "itemCost": 1280,
-      "ImageUrl": "https://example.com/images/177-1074.jpg",
-      "itemStock": 110
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 15Amp. Switched Socket Outlet",
       "itemBrand": "ORANGE",
-      "itemPrice": 1150,
-      "itemCost": 890,
-      "ImageUrl": "https://example.com/images/177-1073.jpg",
-      "itemStock": 95
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 400 Watt Fan Speed Controller with Switch",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "CLASSIC 90 Watt 5Step Humfree Fan Controller",
       "itemBrand": "ORANGE",
-      "itemPrice": 2250,
-      "itemCost": 1750,
-      "ImageUrl": "https://example.com/images/177-1023.jpg",
-      "itemStock": 65
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "100mmX100mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "100mmX100mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "100mmX50mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "100mmX75mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "16mm 1/2 uPVC Conduit Bend White",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "16mm 1/2 uPVC Conduit Pipe (white)",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "16mm 1/2 uPVC Conduit Pipe (yellow)",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "16mm 1/2 uPVC Conduit Socket White",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "16mmX12.5mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "20mm 3/4 uPVC Conduit Bend White",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "20mm 3/4 uPVC Conduit Pipe (white)",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "20mm 3/4 uPVC Conduit Pipe (yellow)",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "20mm 3/4 uPVC Conduit Socket White",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "20mmX12.5mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "25mm / 1 uPVC Conduit Bend White",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "25mm / 1 uPVC Conduit Pipe (white)",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "25mm / 1 uPVC Conduit Pipe (yellow)",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "25mm / 1 uPVC Conduit Socket White",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "25mmX16mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "32mmX16mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "40mmX16mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "50mmX25mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "50mmX50mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "75mmX50mm uPVC Cable Trunking",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Powder Coated 100x100mm Cable Trunking Length with Lid",
       "itemBrand": "ORANGE",
       "itemPrice": 1850,
       "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
       "itemStock": 70
     },
     {
       "itemName": "Powder Coated 100x50mm Cable Trunking Length with Lid",
       "itemBrand": "ORANGE",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Powder Coated 100x75mm Cable Trunking Length with Lid",
       "itemBrand": "ORANGE",
-      "itemPrice": 2250,
-      "itemCost": 1750,
-      "ImageUrl": "https://example.com/images/177-1023.jpg",
-      "itemStock": 65
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Single core insulated, non-sheathed",
       "itemBrand": "KELANI",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://kelanicables.com/front_img/16651175682_1_Single_core_insulated,_non_sheathed.png",
+      "itemStock": 0
     },
     {
       "itemName": "Single core insulated, non-sheathed - flexible conductor",
       "itemBrand": "KELANI",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://kelanicables.com/front_img/16651171972_2_Single_core_insulated,_non_sheathed-flexible_conductor.png",
+      "itemStock": 0
     },
     {
       "itemName": "Single core insulated and sheathed",
       "itemBrand": "KELANI",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://kelanicables.com/front_img/16651177562_3_Single_core_insulated_and_sheathed.png",
+      "itemStock": 0
     },
     {
       "itemName": "Multicore insulated and sheathed - Flat Cable",
       "itemBrand": "KELANI",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://kelanicables.com/front_img/16651179812_4_Multicore_insulated_and_sheathed_-_flat_cable.png",
+      "itemStock": 0
     },
     {
       "itemName": "Multi core insulated and sheathed - flexible conductor",
       "itemBrand": "KELANI",
-      "itemPrice": 1850,
-      "itemCost": 1430,
-      "ImageUrl": "https://example.com/images/177-1018.jpg",
-      "itemStock": 70
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://kelanicables.com/front_img/16651181952_5_Multi_core_insulated_and_sheathed_-_flexible_conductor_1.png",
+      "itemStock": 0
     }
   ],
   "Paints & Finishes": [
     {
       "itemName": "Nippon Roofing Paint (Water Base)-Haris Red",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2248,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/356c3f03d8d026e6547645e4611464564a19ca16.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Vinyl Silk Weatherbond Maxiflex Brilliant White-Exterior",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 4070,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/18a1caa81c66716e0dff0c198a9d8f12eb235302.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Breeze Weather Brilliant white",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2140,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/7cf836e61cd22df14a835a7d93c0fdb5027bf102.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Breeze Brilliant White",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2650,
       "itemCost": 0,
       "ImageUrl": 0,
       "itemStock": 0
@@ -1859,9 +2747,9 @@
     {
       "itemName": "Nippon Vinyl Silk Brilliant White",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2500,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/67b5d1418954e540ddf76a6826a3af686952c3f2.jpg",
       "itemStock": 0
     },
     {
@@ -1869,111 +2757,111 @@
       "itemBrand": "Nippon Paint",
       "itemPrice": 0,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/c407d190bf1b4fd6ac9cc472d371163764972d90.jpg",
       "itemStock": 0
     },
     {
       "itemName": "2K Epoxy Floor Paint - White",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 5950,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/269c2889b5b256ef90bb895b687eaf7e5e29a0a5.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Water Based 1K Floor Paint",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 1720,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/d442060df025908f3db29f61986f033a699920ab.jpg",
       "itemStock": 0
     },
     {
       "itemName": "2K Epoxy Floor Paint -Red/Black/Grey/Brown/Green",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 6150,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/f52339e815875b79bb148afb8b8a39ed5ca3d2a0.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Weatherbond Algae Guard Colors (Exterior use)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 4000,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/9b22bf33f4b3a2e18a2c6801c2e2e094bf0b8912.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Super Gloss Enamel - Special Colors",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 3110,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/87e975dad1285533060839b83a496d8ed7063b4c.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon 3 in 1 Medifresh Paint - White & Colors",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 3640,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/f739faf4bb16b17d001512098764a21cf7444c92.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Super Matt Enamel (White/Black)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 1700,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/760af3250c72a9c0e4cbce37810619ba56f06a9d.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Floor Paint (Q/D) Green",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 1070,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/122fce5be67b3054030634ebbb8eb8e2271fe1cc.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Floor Paint (Q/D)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 1740,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/33fe9c6b2760f63c16736fc599c90eedd688f146.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Super Gloss Enamel - Colors",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 3080,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/09c870b81626e205c1df7d9f952005a089b9bb65.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Super Gloss Enamel - Brilliant White",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 1740,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/4dd9a54abf772432de169b36b251d1f33888d34e.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Vinilex 5000 - Brilliant White (Interior)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2110,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/372a4c9e56a231ba36987542f4976b4690ce90fb.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Easy Wash Paint - Brilliant white",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2770,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/bfcad63121f69a7862cb735126fc29bf318a4d51.jpg",
       "itemStock": 0
     },
     {
@@ -1987,184 +2875,184 @@
     {
       "itemName": "Nippolac Emulsion (White and Colors)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 3140,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/da34a92cf98fe734c2d5277ccdd516432a3c4f8e.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippolac Weatherproof - Brilliant White",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2620,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/a44a5596b71a7b5df7ac9830cc2caecb63614fd5.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippolac Emulsion (Brilliant White)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2950,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/d5c40b6ef0c7e36cf1cdeb554dd1681c33c8516d.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Odour-less Emulsion Paint - Brilliant White (Interior)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2390,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/51a00dc0a91941fc2a63c443a3f92d76243503b8.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Weatherbond Algae Guard - Brilliant White (Exterior)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 4000,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/99f8e55805bee28459dcacddcfeda4d07efb377c.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon 3 in 1 Medifresh Paint - Brilliant White",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 3640,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/f2794d7bcc67cdc3ef23bdad5dcb037c01980d84.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Roofing Paint (Water Base)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2890,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/687a5697b8e83b558af6f2347e7d8856754c4668.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon NC Wood Stain - Solvent Based",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 1730,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/ae9ee5c30b9ec711ce1537f406112ee5c1d43b70.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Aqua Proof 3 in 1",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2860,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/f4efa71aa35c0a76cdceecf9b1d6d1ae73f7906f.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Flex 100 Waterproofing (1 Pack Solution)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2660,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/a3ba73577047b98d108739782f0db03f9dfdabd8.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Aqua Proof 7 in 1",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 3050,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/7c245fe36936e624c1b7b5bd769046989ec13110.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Flex 400 H/D Elastomeric Waterproofing solution (2 Pack Solution)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2260,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/b19f85dfd40e888801b367d2a550a52440d95401.jpg",
       "itemStock": 0
     }
   ,
     {
       "itemName": "Super Premium Paint Roller - Interior (Blue & White)",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 1750,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/6925df41f21b06fbed85617a9dfbc3caaf84f3d5.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Paint Roller 4-Short Handle",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 450,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/80f99e024f34f41f10f84377ab678aa01fc1c7c2.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Super Premium Paint Brush",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 2420,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/e5ece4507c276a7177beff9af9ac230f988918f1.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Superior Black Paint Brush",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 270,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/6eab344d25d739b45b30ef92396dd758547a75f0.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Nippon Superior Gold Brush",
       "itemBrand": "Nippon Paint",
-      "itemPrice": 0,
+      "itemPrice": 320,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://nippon.s3.ap-southeast-1.amazonaws.com/products/3750b2abbc531ab4d2c3222558dea74e1f160656.jpg",
       "itemStock": 0
     },
     {
       "itemName": "Interior Emulsion (Brilliant White)",
       "itemBrand": "JAT PAINTS",
-      "itemPrice": 0,
+      "itemPrice": 2470,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://whitebyjat.com/media/wysiwyg/int-and-ext.917e92570524fd40b63d.webp",
       "itemStock": 0
     },
     {
       "itemName": "Exterior Weather Coat (Brilliant White)",
       "itemBrand": "JAT PAINTS",
-      "itemPrice": 0,
+      "itemPrice": 3010,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://whitebyjat.com/media/wysiwyg/int-and-ext.917e92570524fd40b63d.webp",
       "itemStock": 0
     },
     {
       "itemName": "Acrylic Interior Wall Filler",
       "itemBrand": "JAT PAINTS",
-      "itemPrice": 0,
+      "itemPrice": 960,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://whitebyjat.com/media/wysiwyg/sealer-and-filler.fa4cc26dbbe6cbf3f120.webp",
       "itemStock": 0
     },
     {
       "itemName": "Acrylic Exterior Wall Sealer",
       "itemBrand": "JAT PAINTS",
-      "itemPrice": 0,
+      "itemPrice": 2180,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://whitebyjat.com/media/wysiwyg/sealer-and-filler.fa4cc26dbbe6cbf3f120.webp",
       "itemStock": 0
     },
     {
       "itemName": "WALLZ INTERIOR EMULSION (BRILLIANT WHITE)",
       "itemBrand": "JAT PAINTS",
-      "itemPrice": 0,
+      "itemPrice": 1560,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://whitebyjat.com/media/wysiwyg/wallz-1.6801660a119666afd1c3.webp",
       "itemStock": 0
     },
     {
       "itemName": "WALLZ EXTERIOR EMULSION (BRILLIANT WHITE)",
       "itemBrand": "JAT PAINTS",
-      "itemPrice": 0,
+      "itemPrice": 1720,
       "itemCost": 0,
       "ImageUrl": 0,
       "itemStock": 0
@@ -2172,150 +3060,216 @@
     {
       "itemName": "WALLZ INTERIOR WALL FILLER",
       "itemBrand": "JAT PAINTS",
-      "itemPrice": 0,
+      "itemPrice": 900,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://whitebyjat.com/media/wysiwyg/wallz-1.6801660a119666afd1c3.webp",
       "itemStock": 0
     },
     {
       "itemName": "HYDRO PLUS WATERPROOFING PAINT (BRILLIANT WHITE)",
       "itemBrand": "JAT PAINTS",
-      "itemPrice": 0,
+      "itemPrice": 3290,
       "itemCost": 0,
-      "ImageUrl": 0,
+      "ImageUrl": "https://whitebyjat.com/media/wysiwyg/hydro-1.067ec57486d66255fbec.webp",
       "itemStock": 0
     }
   ],
   "Hand & Power Tools": [
     {
       "itemName": "Claw Hammer (16oz Fiberglass Handle)",
-      "itemPrice": 1650,
-      "itemCost": 1280,
-      "ImageUrl": "https://example.com/images/claw-hammer.jpg",
-      "itemStock": 45
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Measuring Tape (5m / 16ft)",
-      "itemPrice": 750,
-      "itemCost": 550,
-      "ImageUrl": "https://example.com/images/measuring-tape-5m.jpg",
-      "itemStock": 110
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Combination Pliers (8 Inch)",
-      "itemPrice": 1150,
-      "itemCost": 890,
-      "ImageUrl": "https://example.com/images/combination-pliers.jpg",
-      "itemStock": 60
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "2-in-1 Reversible Screwdriver",
-      "itemPrice": 480,
-      "itemCost": 350,
-      "ImageUrl": "https://example.com/images/screwdriver.jpg",
-      "itemStock": 130
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Mason Trowel (7 Inch)",
-      "itemPrice": 850,
-      "itemCost": 640,
-      "ImageUrl": "https://example.com/images/mason-trowel.jpg",
-      "itemStock": 75
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "4 Inch Angle Grinder (750W)",
-      "itemPrice": 12500,
-      "itemCost": 10400,
-      "ImageUrl": "https://example.com/images/angle-grinder.jpg",
-      "itemStock": 18
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "4 Inch Metal Cutting Disc",
-      "itemPrice": "160/1pc",
-      "itemCost": "110/1pc",
-      "ImageUrl": "https://example.com/images/cutting-disc.jpg",
-      "itemStock": 300
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Spirit Level (24 Inch Aluminum)",
-      "itemPrice": "1450/1pc",
-      "itemCost": "1120/1pc",
-      "ImageUrl": "https://example.com/images/spirit-level.jpg",
-      "itemStock": 35
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     }
   ],
   "Fasteners & Adhesives": [
     {
-      "itemName": "2 Inch Common Wire Nails",
-      "itemPrice": "480/1kg",
-      "itemCost": "390/1kg",
-      "ImageUrl": "https://example.com/images/wire-nails-2inch.jpg",
-      "itemStock": 200
+      "itemName": "1 Inch 2mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
     },
     {
-      "itemName": "3 Inch Common Wire Nails",
-      "itemPrice": "470/1kg",
-      "itemCost": "380/1kg",
-      "ImageUrl": "https://example.com/images/wire-nails-3inch.jpg",
-      "itemStock": 220
+      "itemName": "1 1/2 Inch 2mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
     },
     {
-      "itemName": "1.5 Inch Black Gypsum Screws (100 Pack)",
-      "itemPrice": "350/1pkt",
-      "itemCost": "260/1pkt",
-      "ImageUrl": "https://example.com/images/gypsum-screws.jpg",
-      "itemStock": 180
+      "itemName": "1 1/2 Inch 2.65mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
     },
     {
-      "itemName": "6mm Plastic Wall Plugs (100 Pack)",
-      "itemPrice": "220/1pkt",
-      "itemCost": "150/1pkt",
-      "ImageUrl": "https://example.com/images/wall-plugs.jpg",
-      "itemStock": 240
+      "itemName": "2 Inch 2.65mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
     },
     {
-      "itemName": "Clear Silicone Sealant Cartridge (280ml)",
-      "itemPrice": "850/1pc",
-      "itemCost": "670/1pc",
-      "ImageUrl": "https://example.com/images/silicone-sealant.jpg",
-      "itemStock": 95
+      "itemName": "2 Inch 3.35mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
     },
     {
-      "itemName": "Heavy Duty Super Glue (20g)",
-      "itemPrice": "280/1pc",
-      "itemCost": "200/1pc",
-      "ImageUrl": "https://example.com/images/super-glue.jpg",
-      "itemStock": 160
+      "itemName": "2 1/2 Inch 3mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "3 Inch 4mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "3 1/2 Inch 4mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "4 Inch 5mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "5 Inch 5.6mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "6 Inch 5.6mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
+    },
+    {
+      "itemName": "1 1/2 Inch 3mm Steel Nails",
+      "itemBrand": "LANWA",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://www.ceylonsteel.com/wp-content/uploads/2020/07/lanwa-nails-cover.png",
+      "itemStock": 0
     }
   ],
   "Locks & Door Hardware": [
     {
       "itemName": "Heavy Duty Brass Padlock (50mm)",
-      "itemPrice": "1450/1pc",
-      "itemCost": "1150/1pc",
-      "ImageUrl": "https://example.com/images/brass-padlock-50mm.jpg",
-      "itemStock": 80
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "Mortise Door Lock Set (Stainless Steel)",
-      "itemPrice": "3650/1set",
-      "itemCost": "2950/1set",
-      "ImageUrl": "https://example.com/images/mortise-lock.jpg",
-      "itemStock": 35
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "4 Inch Stainless Steel Butt Hinges (Pair)",
-      "itemPrice": "550/1pair",
-      "itemCost": "410/1pair",
-      "ImageUrl": "https://example.com/images/butt-hinges.jpg",
-      "itemStock": 120
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     },
     {
       "itemName": "6 Inch Stainless Steel Tower Bolt",
-      "itemPrice": "480/1pc",
-      "itemCost": "360/1pc",
-      "ImageUrl": "https://example.com/images/tower-bolt.jpg",
-      "itemStock": 100
+      "itemBrand": "Common",
+      "itemPrice": 0,
+      "itemCost": 0,
+      "ImageUrl": "https://img.icons8.com/?size=100&id=1G2BW7-tQJJJ&format=png&color=000000",
+      "itemStock": 0
     }
   ]
 }
